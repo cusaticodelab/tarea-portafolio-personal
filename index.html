@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pathway+Gothic+One&family=Playwrite+NZ+Guides&family=Roboto:ital,wght@0,100..900;1,100..900&family=Special+Gothic+Condensed+One&family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
+    <meta author="Alba Cusati">
+    <meta description="Primer portafolio">
+
+    <title>Portafolio inicial</title>
+</head>
+<body>
+    <header class="encabezado">
+          <h1>Portafolio de Alba Cusati</h1>
+          <h2>Desarrolladora web</h2>
+          <p>Profesional con experiencia en el ámbito de la salud y sólido manejo de tecnologías, capaz de aplicar herramientas digitales para mejorar procesos, análisis y atención de entornos sanitarios y tecnológicos.</p>
+          <figure class="foto-perfil">
+            <img src="/img/foto perfil.png" alt="Foto de perfil de Alba Cusati">
+          </figure>
+            <nav class="nav-lista">
+                 <ul>
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                 </ul>
+            </nav>
+    </header>
+    <main>
+        <section class="sobre-mi">
+            <h2>Sobre mí</h2>
+            <p>Hola, soy Alba Cusati, una desarrolladora web apasionada por crear experiencias atractivas y funcionales. Tengo experiencia en HTML, CSS y JavaScript.</p>
+            <p>Amplia experiencia en equipos multidisciplinarios dentro de laboratorios multinacionales. Gestión y manejo de sistemas informaticos y analisis de datos. Destreza en el diagnostico y resolucion de problemas técnicos. Capacidad para adaptarme a nuevas tecnologías y entornos de trabajo.</p>
+        </section>
+        <section class="formacion">
+            <h2>Formación</h2>
+            <ul class="formacion-lista">
+                <li>Técnico Superior en Laboratorio Clínico y Biomédico (2017-2019)</li>
+                <li>Cursos Especialización Competencias Digitales (2024-2025)</li>
+                <li>Técnico Superior en Administración de Sistemas Informáticos en Red (2025-Actual)</li>
+            </ul>
+            <p><a id="curriculum" href="#curriculum">Curriculum Vitae</a></p>
+        </section>
+        <section class="proyectos">
+            <h2>Proyectos</h2>
+            <article class="proyectos-lista">
+                <h3>Proyecto 1: JS ejercicios</h3>
+                <img class="proyecto-imagen" src="/img/JS app.jpg" alt="Logo de JavaScript">
+                <p>Lista de ejercicios de JavaScript</p>
+            </article>
+            <article class="proyectos-lista">
+                <h3>Proyecto 2: Aplicación para organizar tareas</h3>
+                <img class="proyecto-imagen" src="/img/to do list.jpg" alt="Ejemplo de aplicación de tareas">
+                <p>Aplicación web para gestionar tareas diarias</p>
+            </article>
+            <article class="proyectos-lista">
+                <h3>Proyecto 3: Aplicación para consultar el tiempo</h3>
+                <img class="proyecto-imagen" src="/img/weather app.jpg" alt="Ejemplo de aplicación del tiempo">
+                <p>Aplicación para consultar el tiempo</p>
+            </article>
+        </section>
+
+        <form class="contacto">
+            <label for="name">Nombre</label>
+            <input type="text" required placeholder="Escribe tu nombre">
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" placeholder="ejemplo@email.com" required>
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="Ej:655555555" pattern="[0-9]{10}">
+            <label for="asunto">Mensaje</label>
+            <textarea name="mensaje" id="mensaje" placeholder="Deja aquí tu mensaje..."   rows="4" cols="40" required></textarea>
+            <input type="submit" value="Enviar">
+        </form>
+
+    </main>
+    <footer>
+          <p>&copy; 2025 Alba Cusati. Todos los derechos reservados.</p>
+  <ul>
+    <li><a href="" target="_blank">GitHub</a></li>
+    <li><a href="" target="_blank">LinkedIn</a></li>
+    <li><a href="mailto:albacusati@gmail.com" target="_blank">Email</a></li>
+  </ul>
+    </footer>
+</body>
+</html>
